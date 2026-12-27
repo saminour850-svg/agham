@@ -1,0 +1,6 @@
+{
+  "name": "رَواق — متجر إلكتروني ولوحة تحكم",
+  "description": "متجر إلكتروني عربي متكامل ومتجاوب يدعم متغيرات الألوان والمقاسات والأوزان والأحجام مع سلة تسوق ونموذج طلب ولوحة تحكم شاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
